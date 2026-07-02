@@ -170,8 +170,8 @@ public class MaintenanceRequest
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/MARYAM-memo/SmartMaintenance.git
-cd SmartMaintenance
+git clone https://github.com/Merozsherif/SmartMaintenance-master.git
+cd SmartMaintenance-master
 ```
 
 2. **Configure the database**
@@ -210,8 +210,10 @@ dotnet ef database update
 
 ## 📧 Contact
 
-- **Email**: marimeltaweel26@gmail.com
-- **GitHub**: [@MARYAM-memo](https://github.com/MARYAM-memo)
-- **LinkedIn**: [Marim Mohamed‏](https://linkedin.com/in/marim-m-03055a196)
+
+
+- **Email**: Marwansher3@gmail.com
+- **GitHub**: [@Merozsherif](https://github.com/Merozsherif)
+- **LinkedIn**: [[Marwan Sherif](https://linkedin.com/in/your-linkedin-username)](https://www.linkedin.com/in/marwan-sherif-518601252/)
 
 **⭐ If you like this project, don't forget to give it a star on GitHub! ⭐**
